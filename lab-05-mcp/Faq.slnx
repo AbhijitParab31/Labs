@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/FaqServer/FaqServer.csproj" />
+  <Project Path="tests/FaqServer.Tests/FaqServer.Tests.csproj" />
+</Solution>

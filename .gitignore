@@ -1,0 +1,9 @@
+# About this file: files Git never saves. Build output, test results and installed packages.
+bin/
+obj/
+.run/
+.vs/
+*.user
+TestResults/
+node_modules/
+dist/

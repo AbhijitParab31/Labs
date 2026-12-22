@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "faq": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--project", "${workspaceFolder}/src/FaqServer", "--property:OutDir=../../.run/faq/"]
+    },
+    "microsoft-learn": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    }
+  }
+}

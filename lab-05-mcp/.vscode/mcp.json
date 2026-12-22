@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "faq": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--project", "${workspaceFolder}/src/FaqServer", "--property:OutDir=../../.run/faq/"]
+    }
+  }
+}

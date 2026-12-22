@@ -1,0 +1,27 @@
+// Run these from the menu: Terminal > Run Task. No script files are used.
+{
+  "version": "2.0.0",
+  "windows": {
+    "options": {
+      "shell": {
+        "executable": "cmd.exe",
+        "args": [
+          "/d",
+          "/c"
+        ]
+      }
+    }
+  },
+  "tasks": [
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": "dotnet test Invoicing.slnx",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    }
+  ]
+}
