@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "dotnet .run/guard/Guard.dll",
+        "powershell": "dotnet .run/guard/Guard.dll",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

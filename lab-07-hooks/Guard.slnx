@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Guard/Guard.csproj" />
+  <Project Path="tests/Guard.Tests/Guard.Tests.csproj" />
+</Solution>

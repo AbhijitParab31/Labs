@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/LibraryFines.Core/LibraryFines.Core.csproj" />
+  <Project Path="src/LibraryFines.Cli/LibraryFines.Cli.csproj" />
+  <Project Path="tests/LibraryFines.Tests/LibraryFines.Tests.csproj" />
+</Solution>

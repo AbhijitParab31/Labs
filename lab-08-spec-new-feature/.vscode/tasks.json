@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "windows": {
+    "options": {
+      "shell": {
+        "executable": "cmd.exe",
+        "args": [
+          "/d",
+          "/c"
+        ]
+      }
+    }
+  },
+  "tasks": [
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": "dotnet test ParkingFees.slnx",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Show the three example fees",
+      "type": "shell",
+      "command": "dotnet run --project src/ParkingFees.Cli --property:OutDir=../../.run/cli/ -- fee 09:00 09:25 && dotnet run --project src/ParkingFees.Cli --property:OutDir=../../.run/cli/ --no-build -- fee 09:00 10:10 && dotnet run --project src/ParkingFees.Cli --property:OutDir=../../.run/cli/ --no-build -- fee 08:00 17:00",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "windows": {
+    "options": {
+      "shell": {
+        "executable": "cmd.exe",
+        "args": [
+          "/d",
+          "/c"
+        ]
+      }
+    }
+  },
+  "tasks": [
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": "dotnet test LibraryFines.slnx",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Show the fine: due Fri 8 Jan, returned Mon 11 Jan 2027",
+      "type": "shell",
+      "command": "dotnet run --project src/LibraryFines.Cli --property:OutDir=../../.run/cli/ -- fine 2027-01-08 2027-01-11",
+      "problemMatcher": []
+    }
+  ]
+}

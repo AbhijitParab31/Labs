@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/ParkingFees.Core/ParkingFees.Core.csproj" />
+  <Project Path="src/ParkingFees.Cli/ParkingFees.Cli.csproj" />
+  <Project Path="tests/ParkingFees.Tests/ParkingFees.Tests.csproj" />
+</Solution>

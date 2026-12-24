@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "windows": {
+    "options": {
+      "shell": {
+        "executable": "cmd.exe",
+        "args": [
+          "/d",
+          "/c"
+        ]
+      }
+    }
+  },
+  "tasks": [
+    {
+      "label": "Run tests",
+      "type": "shell",
+      "command": "dotnet test Guard.slnx",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Build the guard",
+      "type": "shell",
+      "command": "dotnet build src/Guard --property:OutDir=../../.run/guard/",
+      "problemMatcher": []
+    },
+    {
+      "label": "Try the guard on a command",
+      "type": "shell",
+      "command": "dotnet .run/guard/Guard.dll --try \"${input:command}\"",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "command",
+      "type": "promptString",
+      "description": "A command Copilot might run",
+      "default": "git merge main"
+    }
+  ]
+}
